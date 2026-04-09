@@ -206,7 +206,7 @@ export const projects: ProjectItem[] = [
 
 export const contactInfo = {
   phone: "03097224478",
-  email: "work.kashif.nadeem@gmail.com",
-  github: "https://github.com/",
-  linkedin: "https://www.linkedin.com/",
+  email: "kashifnadeem.dev@gmail.com",
+  github: "https://github.com/kashif451",
+  linkedin: "https://www.linkedin.com/in/kashifnadeem9",
 };

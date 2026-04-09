@@ -87,7 +87,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </div>
 
-        <div className="mt-8 flex flex-wrap gap-3">
+        {/* <div className="mt-8 flex flex-wrap gap-3">
           <a
             href={project.githubUrl}
             target="_blank"
@@ -106,7 +106,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             <span aria-hidden="true">{">_"}</span>
             Live Demo
           </a>
-        </div>
+        </div> */}
       </div>
     </article>
   );

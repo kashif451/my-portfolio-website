@@ -49,11 +49,12 @@ export const techStack: TechItem[] = [
     accent: "from-cyan-400/40 to-sky-500/10",
   },
   {
-    name: "Next.js",
-    category: "Frontend",
+    name: "Google Analytics",
+    category: "Analytics",
     summary:
-      "App Router-driven interfaces that stay fast, maintainable, and structured for scale.",
-    proficiency: "Comfortable shaping developer-focused frontends with reusable sections, SSR-first rendering, and clean composition.",
+      "Behavior and performance tracking that helps turn shipped products into measurable, optimizable systems.",
+    proficiency:
+      "Used to understand product behavior, user journeys, and performance signals so frontend and backend decisions can be guided by real usage data.",
     accent: "from-sky-400/40 to-blue-500/10",
   },
   {
@@ -85,12 +86,15 @@ export const techStack: TechItem[] = [
 export const experience: ExperienceItem[] = [
   {
     company: "Cvaley",
-    role: "Senior Full Stack Developer",
+    role: "Full Stack Developer",
     period: "Sep 2024 - Present",
     description:
-      "Owning mobile and backend delivery for commerce-focused products where reliability, speed, and smooth UX matter together.",
+      "Owning mobile and backend delivery for full-fledged e-commerce products where reliability, speed, and smooth UX need to work together.",
     highlights: [
-      "Built end-to-end e-commerce applications spanning React Native clients and Laravel-powered business logic.",
+      "Built two complete e-commerce mobile applications, Modmon and the Cvaley e-commerce app, as full-fledged end-to-end products.",
+      "Delivered React Native app flows connected to Laravel-powered backend business logic for catalog, checkout, and order experiences.",
+      "Implemented push notifications, Google Analytics, and Redux-based state management in both mobile applications.",
+      "Added translation features with multilanguage support to make both apps usable across different languages.",
       "Integrated Tap payment gateway flows to support secure and practical checkout experiences.",
       "Improved application load times by 15% through optimization across data flow, rendering, and request handling.",
     ],
@@ -126,39 +130,58 @@ export const experience: ExperienceItem[] = [
 
 export const projects: ProjectItem[] = [
   {
-    name: "Evo Prime",
+    name: "Modmon E-Commerce App",
     description:
-      "A performance-focused commerce experience blending mobile convenience with backend orchestration for reliable ordering flows.",
+      "A full-fledged e-commerce mobile application built to connect product discovery, cart behavior, checkout, notifications, analytics, and backend orchestration into one polished flow.",
     outcome:
-      "Designed to show how product polish, payment logic, and API structure meet in a single mobile-first system.",
-    tech: ["React Native", "Laravel", "REST APIs", "Redux"],
+      "Shows end-to-end ownership across mobile UX, Redux state handling, multilingual support, API coordination, and commerce reliability.",
+    tech: [
+      "React Native",
+      "Laravel",
+      "REST APIs",
+      "Redux",
+      "Google Analytics",
+      "Push Notifications",
+      "Localization",
+    ],
     githubUrl: "https://github.com/",
     liveUrl: "https://example.com/",
     accent: "cyan",
     architecture: [
       "Mobile UI Layer",
-      "State Orchestration",
+      "Redux State",
       "API Gateway",
+      "Push Notifications",
+      "Analytics Events",
       "Payment Services",
-      "Fulfillment Data",
+      "Multilanguage Content",
     ],
   },
   {
-    name: "Health Ease",
+    name: "Cvaley E-Commerce App",
     description:
-      "A healthcare-oriented product concept centered on clean patient-facing journeys, dependable data movement, and maintainable architecture.",
+      "A commerce-focused mobile app experience designed for smooth browsing, practical checkout flows, push notifications, analytics tracking, and dependable backend-connected operations.",
     outcome:
-      "Built to communicate trust, clarity, and coordinated frontend-backend behavior in a sensitive domain.",
-    tech: ["Next.js", "Laravel", "Firebase", "Context API"],
-    githubUrl: "https://github.com/",
+      "Highlights full-stack execution across product UX, Redux state management, translation support, payment integration, and scalable backend communication.",
+    tech: [
+      "React Native",
+      "Laravel",
+      "Redux",
+      "Google Analytics",
+      "Push Notifications",
+      "Localization",
+    ],
+    githubUrl: "https://github.com/kashif451",
     liveUrl: "https://example.com/",
     accent: "blue",
     architecture: [
-      "Patient Portal",
-      "Session State",
+      "Mobile Storefront",
+      "Redux State",
       "Secure APIs",
-      "Realtime Updates",
-      "Care Records",
+      "Push Notifications",
+      "Analytics Events",
+      "Checkout Flow",
+      "Multilanguage Support",
     ],
   },
   {

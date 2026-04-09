@@ -51,7 +51,7 @@ export default function Home() {
           <div className="mx-auto grid w-full max-w-7xl gap-16 px-6 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:px-10 lg:py-28">
             <div className="relative z-10">
               <p className="inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/8 px-4 py-2 text-xs font-medium tracking-[0.26em] text-cyan-200 uppercase">
-                Senior Full Stack Developer
+                Full Stack Developer
                 <span className="h-2 w-2 rounded-full bg-cyan-300" />
               </p>
 
